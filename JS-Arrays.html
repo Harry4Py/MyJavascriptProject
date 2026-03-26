@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+<h2>Bracket Indexing</h2>
+
+<p>JavaScript array elements are accessed using numeric indexes (starting from 0).</p>
+
+Display value of 1st Car:
+<p id="demo"></p>
+<script>
+	const cars 
+	= ["Saab", "Volvo", "BMW"]
+	document.getElementById("demo").innerHTML = cars[0];
+</script>
+<br>
+	Display all cars
+<p id="demo2"></p>
+<script>
+	const cars1 = ["Saab", "Volvo", "BMW"];
+	document.getElementById("demo2").innerHTML = cars1;
+</script>
+
+Display array as a string
+<p id="demo3"></p>
+<script>
+	const fruits = ["Banana", "Orange", "Apple", "Mango"];
+	// Sorting
+	fruits.sort()
+	//Methods of array
+	document.getElementById("demo3").innerHTML = "Length = " + fruits.length + ", " + fruits.toString();
+</script>
+
+
+
+
+<p>JavaScript uses names to access object properties.</p>
+<p id="demo4"></p>
+
+<script>
+	const person = {firstName:"John", lastName:"Doe", age:46};
+	document.getElementById("demo4").innerHTML = person.firstName + " " + person.lastName + person.age;
+</script>
+<br>
+
+<h2>Looping an Array and creating a unordered list</h2>
+<p id="demo5"></p>
+
+<script>
+	const fruits2 = ["Banana", "Orange", "Apple", "Mango", "Pines"];
+	let fLen = fruits2.length;
+
+	let text = "<ul>";
+	for (let i = 0; i < fLen; i++) {
+  		text += "<li>" + fruits2[i] + "</li>";
+	}
+	text += "</ul>";
+
+/* fruits.forEach(myFunction);
+text += "</ul>";
+function myFunction(value) {
+  text += "<li>" + value + "</li>";
+} */
+
+document.getElementById("demo5").innerHTML = text;
+</script>
+</body>
+</html>

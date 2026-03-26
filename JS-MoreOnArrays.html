@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+<h2>The push() Method</h2>
+
+<p>The push method appends a new element to an array.</p>
+<button onclick="myFunction()">Try it</button>
+<p id="demo"></p>
+
+<script>
+const fruits = ["Banana", "Orange", "Apple"];
+document.getElementById("demo").innerHTML = fruits;
+
+function myFunction() {
+  fruits.push("Lemon");
+// Add another element using length property
+//fruits[fruits.length] = "Lemon";  // Adds "Lemon" to fruits
+  document.getElementById("demo").innerHTML = fruits;
+}
+</script>
+<br>
+<p>Call a function once for each array element:</p>
+<p id="demo1"></p>
+
+<script>
+const numbers = [45, 4, 9, 16, 25];
+
+let txt = "";
+numbers.forEach(myFunction);
+document.getElementById("demo1").innerHTML = txt;
+
+function myFunction(value, index, array) {
+  txt += value + "<br>" ; 
+}
+</script>
+<!--Add a button, onclick find the sum and display it -->
+<label for="username">Sum of numbers:</label>
+<input type="text" id="lname" name="lname" >
+<p id="demo3"></p>
+<script>
+const numbers2 = [45, 4, 9, 16, 25];
+
+let txt2 = 0;
+numbers2.forEach(myFunction);
+document.getElementById("lname").value = txt2;
+
+function myFunction(value, index, array) {
+  txt2 += value ; 
+}
+</script>
+</body>
+</html>

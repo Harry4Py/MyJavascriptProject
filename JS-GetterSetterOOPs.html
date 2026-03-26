@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<h1>JavaScript Simple OOPS</h1>
+
+<button type="button" onclick="GetterSetterOOPJS()">Simple OOPs</button>
+<p id="message"></p>
+
+<script>
+function GetterSetterOOPJS()
+{
+class Dog {
+  constructor(name) {
+    this.name = name;
+  }
+
+  // Getter method
+  get dogName() {
+    return this.name;
+  }
+
+  // Setter method
+  set dogName(newName) {
+    this.name = newName;
+  }
+
+  // Regular method
+  bark() {
+    console.log(`${this.name} says woof!`);
+  }
+}
+
+// creating an object
+let myDog = new Dog('Rayne');
+console.log(myDog.name);
+
+myDog.dogName = 'Buddy';
+console.log(myDog.name);
+
+myDog.bark();	
+}
+</script>
+
+</body>
+</html>

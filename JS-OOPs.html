@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<h1>JavaScript OOPS</h1>
+
+<button type="button" onclick="OOPJS()">Result:</button>
+<p id="message"></p>
+
+<script>
+function OOPJS()
+{
+class Animal {
+  constructor(name) {
+    this.name = name;
+  }
+  makeSound() {
+    console.log(`${this.name} makes a noise.`);
+  }
+}
+
+class Dog extends Animal {
+  constructor(name) {
+    super(name); // Call the parent class's constructor
+  }
+  makeSound() {
+    console.log(`${this.name} barks.`); // Method overriding (polymorphism)
+  }
+}
+
+const animal = new Animal('Creature');
+const dog = new Dog('Buddy');
+
+animal.makeSound(); // Output: Creature makes a noise.
+dog.makeSound();    // Output: Buddy barks.
+	
+}
+</script>
+
+</body>
+</html>
